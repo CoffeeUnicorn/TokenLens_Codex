@@ -1,0 +1,3 @@
+Acknowledgments
+
+This TokenLens program (widget) is a creation by Eric Kiachan Zhang, who designed and wrote the initial version of the program and performed important debugging work. The owner of this GitHub repository has only made some simple optimizations.
