@@ -1,3 +1,5 @@
+<img width="358" height="608" alt="2" src="https://github.com/user-attachments/assets/0b1b2dc4-1e4a-433e-9da1-40224338461f" />
+<img width="358" height="608" alt="1" src="https://github.com/user-attachments/assets/1b4eb1d2-ac2c-4352-9856-27bbe69a3e9f" />
 # TokenLens_Codex
 
 TokenLens is a small Windows desktop widget for checking how many tokens you
